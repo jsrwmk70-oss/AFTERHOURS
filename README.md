@@ -1,7 +1,7 @@
 # AFTERHOURS
 Beyond the screen lies a universe of stories. Welcome to AFTERHOURS( simply a NETFLIX clone), my frontend project.
 
-**AfterHours** is a Netflix-inspired, responsive movie streaming platform interface built using **HTML5, CSS3, and Vanilla JavaScript**. It offers an interactive movie-browsing experience with a modern UI, allowing users to explore movies, filter by genre, search titles in real time, manage a personal watchlist, and discover random movies through the *Surprise Me* feature.
+**AfterHours** is a Netflix-inspired, responsive movie streaming platform interface built using **HTML5, CSS3, and Vanilla JavaScript**. It offers an interactive movie-browsing experience with a modern UI, allowing users to explore movies, filter by genre, search titles in real time, manage a personal watchlist, and discover random movies through the *Surprise Me* feature. Static videos can be played which is coded into HTML (<video>).
 
 ### ✨ Features
 - 🎥 Cinematic hero section with a modern streaming-style design.
